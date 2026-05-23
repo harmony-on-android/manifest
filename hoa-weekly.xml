@@ -18,4 +18,6 @@
            remote="hoa" revision="hoa-weekly" />
   <project path="plugins" name="plugins"
            remote="hoa" revision="hoa-weekly" />
+  <project path="build_plugins" name="build_plugins"
+           remote="hoa" revision="hoa-weekly" />
 </manifest>
