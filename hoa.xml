@@ -5,6 +5,18 @@
   <!-- ArkUI-X baseline: pull all non-customized repos -->
   <include name="default.xml" />
 
+  <!-- Remove baseline definitions before overriding with HOA branches -->
+  <!-- Projects from default.xml -->
+  <remove-project name="app_framework" />
+  <remove-project name="arkui_for_android" />
+  <remove-project name="plugins" />
+  <remove-project name="build_plugins" />
+  <!-- Projects from openharmony.xml -->
+  <remove-project name="arkcompiler_ets_runtime" />
+  <remove-project name="build" />
+  <remove-project name="arkui_napi" />
+  <remove-project name="graphic_graphic_2d" />
+
   <!-- HOA customized repos: override to harmony-on-android / hoa branch -->
   <project path="arkcompiler/ets_runtime" name="arkcompiler_ets_runtime"
            remote="hoa" revision="hoa" />
