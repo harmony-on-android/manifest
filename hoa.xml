@@ -13,6 +13,7 @@
   <remove-project name="build_plugins" />
   <!-- Projects from openharmony.xml -->
   <remove-project name="arkcompiler_ets_runtime" />
+  <remove-project name="arkui_ace_engine" />
   <remove-project name="build" />
   <remove-project name="arkui_napi" />
   <remove-project name="graphic_graphic_2d" />
@@ -23,6 +24,8 @@
   <project path="build" name="build"
            remote="hoa" revision="hoa" />
   <project path="foundation/appframework" name="app_framework"
+           remote="hoa" revision="hoa" />
+  <project path="foundation/arkui/ace_engine" name="arkui_ace_engine"
            remote="hoa" revision="hoa" />
   <project path="foundation/arkui/ace_engine/adapter/android"
            name="arkui_for_android" remote="hoa" revision="hoa" />
