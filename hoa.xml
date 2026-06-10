@@ -17,6 +17,7 @@
   <remove-project name="build" />
   <remove-project name="arkui_napi" />
   <remove-project name="graphic_graphic_2d" />
+  <remove-project name="third_party_skia" />
 
   <!-- HOA customized repos: override to harmony-on-android / hoa branch -->
   <project path="arkcompiler/ets_runtime" name="arkcompiler_ets_runtime"
@@ -38,5 +39,7 @@
   <project path="third_party/musl" name="third_party_musl"
            remote="hoa" revision="hoa" />
   <project path="foundation/graphic/graphic_2d" name="graphic_graphic_2d"
+           remote="hoa" revision="hoa" />
+  <project path="third_party/skia" name="third_party_skia"
            remote="hoa" revision="hoa" />
 </manifest>
